@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales and Purchase Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Sales and Purchase Management</h1>
+
+<div class="card-container">
+    <div class="card">
+        <h2>Sales</h2>
+        <button onclick="showForm('sales')">Add Sale</button>
+
+        <div id="salesForm">
+            <form id="salesInputForm">
+                <label for="salesDate">Date:</label>
+                <input type="date" id="salesDate" required><br><br>
+
+                <label for="salesProduct">Product:</label>
+                <input type="text" id="salesProduct" required><br><br>
+
+                <label for="salesQuantity">Quantity:</label>
+                <input type="number" id="salesQuantity" required><br><br>
+
+                <label for="salesPrice">Price:</label>
+                <input type="number" id="salesPrice" step="0.01" required><br><br>
+
+                <button type="button" onclick="addSale()">Add</button>
+                <button type="button" onclick="hideForm('sales')">Cancel</button>
+            </form>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody id="salesTable"></tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Purchases</h2>
+        <button onclick="showForm('purchase')">Add Purchase</button>
+
+        <div id="purchaseForm">
+            <form id="purchaseInputForm">
+                <label for="purchaseDate">Date:</label>
+                <input type="date" id="purchaseDate" required><br><br>
+
+                <label for="purchaseProduct">Product:</label>
+                <input type="text" id="purchaseProduct" required><br><br>
+
+                <label for="purchaseQuantity">Quantity:</label>
+                <input type="number" id="purchaseQuantity" required><br><br>
+
+                <label for="purchasePrice">Price:</label>
+                <input type="number" id="purchasePrice" step="0.01" required><br><br>
+
+                <button type="button" onclick="addPurchase()">Add</button>
+                <button type="button" onclick="hideForm('purchase')">Cancel</button>
+            </form>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody id="purchaseTable"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
